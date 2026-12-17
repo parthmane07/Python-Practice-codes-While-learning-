@@ -56,3 +56,7 @@ with open("students.txt", "r") as f:
         f.write("Highest:" + str(highest_scorer) + " " + str(highest_marks) + "\n")
         f.write("Lowest:" + str(lowest_scorer) + " " + str(lowest_marks) + "\n")
         f.write("Average:" + str(avg))
+
+# This is used to display the whole containt of file in output...
+with open("result.txt", "r") as f:
+    print(f.read())
