@@ -1,6 +1,6 @@
 import csv
 
-with open("students.csv", "r") as f:
+with open("studentRead.csv", "r") as f:
     reader = csv.reader(f)
 
     next(reader)  # Skip header row
